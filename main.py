@@ -36,25 +36,11 @@
 # 16. Fibonacci Series: Generate the first 10 Fibonacci numbers.
 #
 # 17. Flatten a List: Convert [[1, 2], [3, 4], [5, 6]] into [1, 2, 3, 4, 5, 6].
-#
+
 # 18. Character Frequency: Count how many times each character appears in "programming".
-#
-# 19. Password Validator: Write a program that checks whether a password has:
-#
-# At least 8 characters.
-#
-# At least one uppercase letter.
-#
-# At least one lowercase letter.
-#
-# At least one digit.
-#
+
 # 20. Student Management System: Create a program that can:
-#
 # Add a student.
-#
 # Display all students.
-#
 # Search for a student.
-#
 # Delete a student.
