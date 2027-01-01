@@ -1,0 +1,12 @@
+{
+  "doctors": [
+    {
+      "name": "John Smith",
+      "specialty": "officer",
+      "fee": 100000.0,
+      "phone": "0922574269"
+    }
+  ],
+  "patients": [],
+  "appointments": []
+}
